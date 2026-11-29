@@ -1,0 +1,6 @@
+{
+  "name": "Velada — Galería Viva",
+  "description": "Presentación fotográfica interactiva con movimiento de balanceo y temblor, textos editables por imagen, ventana de bienvenida personalizable y fondo musical en ciclo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
